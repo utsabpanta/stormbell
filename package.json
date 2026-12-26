@@ -1,0 +1,17 @@
+{
+  "name": "stormbell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A six-level platform game in one HTML file",
+  "scripts": {
+    "build": "node build.mjs .",
+    "test": "node tests/page.test.js . menus && node tests/page.test.js . 0 && node tests/page.test.js . 5"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya-sans": "^6.0.0",
+    "@fontsource/berkshire-swash": "^6.0.0",
+    "@napi-rs/canvas": "^1.2.1",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0"
+  }
+}
